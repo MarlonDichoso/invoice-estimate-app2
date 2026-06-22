@@ -1,0 +1,19 @@
+{
+  "name": "invoice-estimate-mobile",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Mobile invoice and estimate generator with APK build support.",
+  "scripts": {
+    "start": "npx http-server www -p 8080",
+    "cap:add:android": "npx cap add android",
+    "cap:sync": "npx cap sync android",
+    "android:debug": "cd android && ./gradlew assembleDebug"
+  },
+  "dependencies": {
+    "@capacitor/android": "^6.1.2",
+    "@capacitor/cli": "^6.1.2",
+    "@capacitor/core": "^6.1.2",
+    "http-server": "^14.1.1"
+  },
+  "devDependencies": {}
+}

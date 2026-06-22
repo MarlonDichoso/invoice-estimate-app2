@@ -1,0 +1,6 @@
+{
+  "appId": "com.jfrestoration.invoiceestimate",
+  "appName": "Invoice Estimate",
+  "webDir": "www",
+  "bundledWebRuntime": false
+}
