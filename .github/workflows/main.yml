@@ -32,7 +32,7 @@ jobs:
       - name: Unzip web app if needed
         run: |
           if [ ! -d "www" ] && [ -f "www.zip" ]; then
-            unzip www.zip
+            python -c "import zipfile, pathlib; z=zipfile.ZipFile('www.zip'); [((pathlib.Path(i.filename.replace('\\\\','/')).parent.mkdir(parents=True, exist_ok=True)), pathlib.Path(i.filename.replace('\\\\','/')).write_bytes(z.read(i))) for i in z.infolist() if not i.is_dir()]"
           fi
 
       - name: Create Android project
